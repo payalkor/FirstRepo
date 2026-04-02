@@ -1,0 +1,7 @@
+Testing.txt
+vendor/
+node_modules/
+.vscode/
+.env
+*.log
+.DS_Store
